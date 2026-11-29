@@ -109,7 +109,13 @@ HTML/CSS, JavaScript (Fetch API), Google Apps Script, Google Sheets API, GitHub 
 - Готов к выполнению тестовых заданий и дальнейшему обучению.
 
 ---
-
+### ⛽ Учёт топлива и пробега (Fuel & Mileage Tracker)
+**Веб-приложение (HTML/JS) + Android APK** для автоматизированного учёта расхода топлива, пробега и параметров авто.
+- **Функционал:** поддержка бензина и газа, сезонные нормы расхода, авторасчёт остатков, экспорт/импорт данных (файл копии).
+- **QA & Документация:** разработано полное описание использования (README), протестирована логика переходов между месяцами и корректность математических расчётов.
+- **Стек:** HTML, CSS, JavaScript (Local Storage), Git.
+- 🔗 [Репозиторий проекта](https://github.com/dryniavolk/FuelVolk)| 📥 [Скачать APK](https://github.com/ТВОЙ_НИК/fuel-log-app/blob/main/fuel-log.apk)
+  
 ## Контакты
 - GitHub: https://github.com/dryniavolk
 - Email: gazregion2013@gmail.com
