@@ -112,7 +112,7 @@ HTML, CSS, JavaScript, Git, GitHub Pages (для веб-версии).
 **Ссылки:**  
 - 🔗 [Репозиторий проекта](https://github.com/dryniavolk/FuelVolk)
 - 📥 [Скачать APK](https://github.com/dryniavolk/FuelVolk/raw/main/fuelVolk__v1.0.0.APK)
-- 💻 [Открыть веб-версию](https://github.com/dryniavolk/FuelVolk/raw/main/fuelVolk.html) *(или укажи ссылку на GitHub Pages, если она есть)*
+- 💻 [Открыть веб-версию](https://github.com/dryniavolk/FuelVolk/raw/main/fuelVolk.html) 
 
 ## 🛠 Технический стек
 - **Языки:** Python, JavaScript (базово)
