@@ -92,6 +92,28 @@ HTML/CSS, JavaScript (Fetch API), Google Apps Script, Google Sheets API, GitHub 
 
 ---
 
+## Проект 4: Учёт топлива и пробега (Fuel & Mileage Tracker)
+
+**Задача:**  
+Создать кроссплатформенное решение (веб + Android APK) для автоматизированного учёта расхода топлива, пробега и параметров автомобиля с поддержкой сезонных норм.
+
+**Что сделано:**
+- Разработал интерфейс на HTML/CSS/JS с сохранением данных в Local Storage.
+- Реализовал логику авторасчёта остатков и поддержки разных типов топлива (бензин/газ).
+- Провёл функциональное тестирование математических расчётов и переходов между месяцами.
+- Подготовил полную документацию (README) и инструкцию по развёртыванию.
+
+**Технологии:**  
+HTML, CSS, JavaScript, Git, GitHub Pages (для веб-версии).
+
+**Результаты:**  
+Создано рабочее приложение, доступное как в браузере, так и в виде APK-файла. Исключены ошибки ручного подсчёта расхода.
+
+**Ссылки:**  
+- 🔗 [Репозиторий проекта](https://github.com/dryniavolk/FuelVolk)
+- 📥 [Скачать APK](https://github.com/dryniavolk/FuelVolk/raw/main/fuelVolk__v1.0.0.APK)
+- 💻 [Открыть веб-версию](https://github.com/dryniavolk/FuelVolk/raw/main/fuelVolk.html) *(или укажи ссылку на GitHub Pages, если она есть)*
+
 ## 🛠 Технический стек
 - **Языки:** Python, JavaScript (базово)
 - **Фреймворки:** pytest, Selenium, Requests
@@ -109,15 +131,7 @@ HTML/CSS, JavaScript (Fetch API), Google Apps Script, Google Sheets API, GitHub 
 - Готов к выполнению тестовых заданий и дальнейшему обучению.
 
 ---
-## ⛽ Проект 4.Учёт топлива и пробега (Fuel & Mileage Tracker)
-**Веб-приложение (HTML/JS) + Android APK** для автоматизированного учёта расхода топлива, пробега и параметров авто.
-- **Функционал:** поддержка бензина и газа, сезонные нормы расхода, авторасчёт остатков, экспорт/импорт данных (файл копии).
-- **QA & Документация:** разработано полное описание использования (README), протестирована логика переходов между месяцами и корректность математических расчётов.
-- **Стек:** HTML, CSS, JavaScript (Local Storage), Git.
-- 🔗 [Репозиторий проекта](https://github.com/dryniavolk/FuelVolk)|
-- 📥 [Скачать APK](https://github.com/dryniavolk/FuelVolk/raw/main/fuelVolk__v1.0.0.APK)
-- 💻 [Скачать HTML-файл](https://github.com/dryniavolk/FuelVolk/raw/main/fuelVolk.html)
-  
+
 ## Контакты
 - GitHub: https://github.com/dryniavolk
 - Email: gazregion2013@gmail.com
