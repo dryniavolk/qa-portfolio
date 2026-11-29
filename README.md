@@ -114,7 +114,7 @@ HTML/CSS, JavaScript (Fetch API), Google Apps Script, Google Sheets API, GitHub 
 - **Функционал:** поддержка бензина и газа, сезонные нормы расхода, авторасчёт остатков, экспорт/импорт данных (файл копии).
 - **QA & Документация:** разработано полное описание использования (README), протестирована логика переходов между месяцами и корректность математических расчётов.
 - **Стек:** HTML, CSS, JavaScript (Local Storage), Git.
-- 🔗 [Репозиторий проекта](https://github.com/dryniavolk/FuelVolk)| 📥 [Скачать APK](https://github.com/ТВОЙ_НИК/fuel-log-app/blob/main/fuel-log.apk)
+- 🔗 [Репозиторий проекта](https://github.com/dryniavolk/FuelVolk)| 📥 [Скачать APK](https://github.com/dryniavolk/FuelVolk/raw/main/fuelVolk__v1.0.0.APK)
   
 ## Контакты
 - GitHub: https://github.com/dryniavolk
